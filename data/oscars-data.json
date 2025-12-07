@@ -1,5 +1,128 @@
 {
-  "oscars": [],
+  "oscars": [
+    {
+      "title": "98th Academy Awards",
+      "year": 2026,
+      "categories": [
+        {
+          "name": "Actor in a Leading Role",
+          "nominations": [],
+          "id": "1765116207103-b7b05qo"
+        },
+        {
+          "name": "Actor in a Supporting Role",
+          "nominations": [],
+          "id": "1765116213236-256usv9"
+        },
+        {
+          "name": "Actress in a Leading Role",
+          "nominations": [],
+          "id": "1765116223682-r36aqog"
+        },
+        {
+          "name": "Actress in a Supporting Role",
+          "nominations": [],
+          "id": "1765116228680-avyqncp"
+        },
+        {
+          "name": "Animated Feature Film",
+          "nominations": [],
+          "id": "1765116235568-1cloqw1"
+        },
+        {
+          "name": "Animated Short Film",
+          "nominations": [],
+          "id": "1765116243909-iochje4"
+        },
+        {
+          "name": "Cinematography",
+          "nominations": [],
+          "id": "1765116250150-dsq025q"
+        },
+        {
+          "name": "Costume Design",
+          "nominations": [],
+          "id": "1765116256788-ibjoygj"
+        },
+        {
+          "name": "Directing",
+          "nominations": [],
+          "id": "1765116261838-ijf8vb3"
+        },
+        {
+          "name": "Documentary Feature Film",
+          "nominations": [],
+          "id": "1765116269297-wdp748o"
+        },
+        {
+          "name": "Documentary Short Film",
+          "nominations": [],
+          "id": "1765116276805-gfic8mk"
+        },
+        {
+          "name": "Film Editing",
+          "nominations": [],
+          "id": "1765116285006-ny9d18j"
+        },
+        {
+          "name": "Casting",
+          "nominations": [],
+          "id": "1765116287331-9n6t0lc"
+        },
+        {
+          "name": "International Feature Film",
+          "nominations": [],
+          "id": "1765116296896-ke87ji7"
+        },
+        {
+          "name": "Makeup and Hairstyling",
+          "nominations": [],
+          "id": "1765116305837-zggu2xr"
+        },
+        {
+          "name": "Music (Original Score)",
+          "nominations": [],
+          "id": "1765116314840-nseqla2"
+        },
+        {
+          "name": "Best Picture",
+          "nominations": [],
+          "id": "1765116324369-e6abxu2"
+        },
+        {
+          "name": "Production Design",
+          "nominations": [],
+          "id": "1765116330868-h1yre42"
+        },
+        {
+          "name": "Live Action Short Film",
+          "nominations": [],
+          "id": "1765116340331-9bw8gnp"
+        },
+        {
+          "name": "Sound",
+          "nominations": [],
+          "id": "1765116344507-t8t1b3x"
+        },
+        {
+          "name": "Visual Effects",
+          "nominations": [],
+          "id": "1765116351154-0h6qfmy"
+        },
+        {
+          "name": "Writing (Adapted Screenplay)",
+          "nominations": [],
+          "id": "1765116357809-dxu7ou7"
+        },
+        {
+          "name": "Writing (Original Screenplay)",
+          "nominations": [],
+          "id": "1765116365913-pkfjdyq"
+        }
+      ],
+      "id": "1765116044283-lre2dup"
+    }
+  ],
   "films": [
     {
       "title": "Anora",

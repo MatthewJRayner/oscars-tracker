@@ -1,0 +1,20 @@
+{
+  "oscars": [],
+  "films": [
+    {
+      "title": "Anora",
+      "year": 2025,
+      "director": "Sean Baker",
+      "seen": false,
+      "id": "1765114061931-u396kck",
+      "poster": "https://image.tmdb.org/t/p/original/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg"
+    },
+    {
+      "title": "The Brutalist",
+      "year": 2025,
+      "director": "Brady Corbet",
+      "seen": false,
+      "id": "1765114545676-93bf3q8"
+    }
+  ]
+}
